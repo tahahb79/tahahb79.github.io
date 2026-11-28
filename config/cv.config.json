@@ -115,7 +115,7 @@
         },
         "languages": {
             "title": "Languages",
-            "items": ["English: TOEFL booked for December 2026"]
+            "items": ["English: Upper intermediate"]
         },
         "references": {
             "title": "References",
@@ -140,6 +140,6 @@
         "googleScholar": "https://scholar.google.com/citations?view_op=list_works&hl=en&user=jXs8DigAAAAJ"
     },
     "footer": {
-        "lastUpdated": "September 2026"
+        "lastUpdated": "November 2026"
     }
 }
