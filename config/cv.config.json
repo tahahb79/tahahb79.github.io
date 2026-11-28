@@ -36,13 +36,6 @@
             "title": "Education",
             "degrees": [
                 {
-                    "degree": "Master of Science in Artificial Intelligence",
-                    "school": "Islamic Azad University",
-                    "location": "Hamedan, Iran",
-                    "period": "Oct 2024 – present",
-                    "details": ["Cumulative GPA: 18.73/20 (93.65/100)"]
-                },
-                {
                     "degree": "Bachelor of Science in Computer Engineering",
                     "school": "Hamedan University of Technology",
                     "location": "Hamedan, Iran",
